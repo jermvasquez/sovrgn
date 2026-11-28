@@ -3,7 +3,7 @@ import { nameJeremyInDropTeaser } from "@/lib/config";
 export const heroHeadline = "God is. We are not.";
 
 export const heroSubhead =
-  'SOVRGN (pronounced "Sovereign") is clean streetwear for Christians who are done performing.';
+  'SOVRGN (pronounced "Sovereign") is streetwear for Christians learning to rest in the God who holds it all.';
 
 export const emailPlaceholder = "Your email";
 
@@ -40,7 +40,7 @@ export const pageTitle =
   "SOVRGN (say it Sovereign) | Always Look to the Cross";
 
 export const pageDescription =
-  "SOVRGN (pronounced Sovereign) is clean Christian streetwear. God is sovereign. We aren't. Get launch alerts for the first drop.";
+  'SOVRGN (pronounced "Sovereign") is streetwear for Christians learning to rest in the God who holds it all. Get launch alerts for the first drop.';
 
 export const confirmationSubject =
   "You're on the list (it's pronounced Sovereign)";

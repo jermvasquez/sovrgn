@@ -199,7 +199,7 @@ html[data-wordmark="archivo-wide"] .wordmark {
 }
 
 .wordmark [data-ghost="true"] {
-  color: rgba(237, 232, 223, 0.18);
+  color: rgba(237, 232, 223, 0.11);
 }
 
 .hero-copy {
