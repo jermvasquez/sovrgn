@@ -41,7 +41,7 @@ export async function SocialCard() {
               key={`${letter.char}-${index}`}
               style={{
                 display: "flex",
-                color: letter.ghost ? "rgba(237,232,223,0.11)" : "#EDE8DF",
+                color: letter.ghost ? "rgba(237,232,223,0.065)" : "#EDE8DF",
               }}
             >
               {letter.char}
